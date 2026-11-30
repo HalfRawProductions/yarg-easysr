@@ -22,4 +22,4 @@ to have many instruments in single chart/download)
 
 _New look of site, includes enchor.us too..._
 
-<img width="896" height="730" alt="Snimka zaslona 2026-11-30 132459" src="https://github.com/user-attachments/assets/fc0a110c-589f-49b0-bb9a-59a8f2940898" />
+<img width="917" height="729" alt="Snimka zaslona 2026-11-30 132949" src="https://github.com/user-attachments/assets/7a30f086-c289-4f1b-a638-d24dc75ccb07" />
