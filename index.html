@@ -332,7 +332,7 @@ window.AMBIENT = { snow: "on", rain: "off", leaves: "off", button: "off" };
       const box = el("div", "versions");
       box.appendChild(el("div", "note", "Loading…"));
       row.after(box);
-      loadChunk(s.id.slice(0, 2)).then(chunk => {
+      loadChunk((parseInt(s.id.slice(0, 2), 16) % 64).toString(16).padStart(2, "0")).then(chunk => {
         const versions = (chunk[s.id] || []).filter(v => !s.from || v[0] === s.from);
         box.textContent = "";
         if (!versions.length) box.appendChild(el("div", "note", "No download link yet."));
