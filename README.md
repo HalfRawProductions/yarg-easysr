@@ -3,7 +3,7 @@ Find YARG compatible songs from a RhythmVerse.co & Enchor.us catalog and streaml
 
 Website: https://halfrawproductions.github.io/yarg-easysr/
 
-Filters
+**Filters**
 
 First row:
 All sources includes drums and keys chart/s from both sites (RhythmVerse.co & Enchor.us)
