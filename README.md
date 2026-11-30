@@ -15,6 +15,7 @@ Drums only includes drums chart (+ depends on first row filters).
 Pro Keys only includes keys chart (+ depends on first row filters).
 
 For multi-instrumentalist (drums & keys)
+
 All includes drums & keys chart (+ depends on first row filters
 Drums AND Pro Keys are just chart's that has drums & keys in single chart/download.
 (for multi-instrumentalist this may be more important to check it first,
