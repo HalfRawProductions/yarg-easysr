@@ -2,13 +2,10 @@ YARG song request (pro drums & pro keys charts) & downloads search for Twitch.
 Find YARG compatible songs from a RhythmVerse.co & Enchor.us catalog and streamline requests.
 
 Website: https://halfrawproductions.github.io/yarg-easysr/
-
-<img width="917" height="729" alt="Snimka zaslona 2026-11-30 132949" src="https://github.com/user-attachments/assets/7a30f086-c289-4f1b-a638-d24dc75ccb07" />
-
-
-
 Donation link: https://streamelements.com/halfrawproductions/tip
 
+<img width="917" height="729" alt="Snimka zaslona 2026-11-30 132949" src="https://github.com/user-attachments/assets/7a30f086-c289-4f1b-a638-d24dc75ccb07" />
+ 
 **Filters**
 
 First row:
